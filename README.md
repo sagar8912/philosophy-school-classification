@@ -1,0 +1,1 @@
+# philosophy-school-classification
